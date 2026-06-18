@@ -1,0 +1,6 @@
+{
+  "name": "LorryFuel India",
+  "description": "Fuel tracking, secure parking locator, and route efficiency optimization for lorry drivers in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
